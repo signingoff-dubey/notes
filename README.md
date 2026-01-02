@@ -1,5 +1,6 @@
 # My Notes App - Web-Based Note Management System
 URL - https://web-notes-kabir.netlify.app
+
 A secure, responsive, multi-user note-taking application built using **Web Fundamentals**. This project operates entirely on the client side, leveraging the browser's storage capabilities to manage data persistence without the need for a backend server.
 
 ## 🚀 Overview
